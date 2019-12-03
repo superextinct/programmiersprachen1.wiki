@@ -30,6 +30,17 @@ var meineZahl = 12;
 ```
 
 # Anweisungsblock
+Mithilfe von Anweisungsblöcken (sog. "Conditionals") lässt sich die Ausführung von Code steuern.
+
+## if
+```js
+if (mouseIsPressed) {
+	// Wird nur ausgeführt, wenn die Maus gedrückt ist
+}
+```
+
+## if, else
+
 ```js
 if (mouseIsPressed) {
 	// Die Maus ist gedrückt, weiße Füllung
@@ -37,6 +48,20 @@ if (mouseIsPressed) {
 } else {
 	// Die Maus ist nicht gedrückt, schwarze Füllung
 	fill(0);
+}
+```
+
+## if, elseif, else
+```js
+if (mouseX >= 300) {
+	// X-Koordination der Maus ist größer/gleich 300
+} else if (mouseX >= 200) {
+	// X-Koordination der Maus ist größer/gleich 200
+}
+// hier können beliebig viele "else if"-Statements angeführt werden
+// } else if (…) { … }
+else {
+ 	// Wenn keine andere Bedingung zutrifft
 }
 ```
 
