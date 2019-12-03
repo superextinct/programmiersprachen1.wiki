@@ -39,3 +39,22 @@ if (mouseIsPressed) {
 	fill(0);
 }
 ```
+
+# Schleifen
+Es gibt zwei unterschiedliche Schreibweisen von Schleifen: 
+
+## while Syntax
+```js
+var x = 0;
+while (x < width) {
+	ellipse(x, 200, 25, 25);
+	x = x + 50;
+}
+```
+
+## for Syntax
+```js
+for(var x = 0; x < width; x = x + 50) {
+	ellipse(x, 200, 25, 25);
+}
+```
